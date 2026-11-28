@@ -1,5 +1,9 @@
 # diff-speed-01-run-20261126 — faster drop-in for makefun-diff 1.0.0
 
+[![make.fun · diff-speed-01-run-20261126](https://make.fun/badge/diff-speed-01-run-20261126.svg)](https://make.fun/bounty/diff-speed-01-run-20261126?utm_source=github&utm_medium=readme&utm_campaign=diff-speed-01-run-20261126)
+[![rank](https://make.fun/badge/diff-speed-01-run-20261126/ytta90/diff-speed-01-run-20261126/rank.svg)](https://make.fun/bounty/diff-speed-01-run-20261126/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=diff-speed-01-run-20261126)
+[![reward](https://make.fun/badge/diff-speed-01-run-20261126/ytta90/diff-speed-01-run-20261126/reward.svg)](https://make.fun/bounty/diff-speed-01-run-20261126?utm_source=github&utm_medium=readme&utm_campaign=diff-speed-01-run-20261126)
+
 A from-scratch, dependency-free ES module (`solve.js`) whose `run({old, new})`
 returns exactly makefun-diff 1.0.0's patch string for every input, plus `main.ts`,
 the program the harness runs (`node /bot/main.ts`).
